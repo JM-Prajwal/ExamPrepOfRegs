@@ -217,3 +217,255 @@ window.DGCA_QUESTIONS.push(
   {
     id: "c2_20",
     topic: "ATC & Separation",
+    q: "What is the shortest wake turbulence radar separation distance for a 'Light' aircraft landing behind a 'Heavy' aircraft?",
+    options: ["3 NM", "4 NM", "5 NM", "6 NM"],
+    ans: 3,
+    ref: "PANS-ATM Doc 4444",
+    exp: "Wake turbulence radar separation: Heavy behind Heavy = 4 NM | Medium behind Heavy = 5 NM | Light behind Heavy = 6 NM | Light behind Medium = 5 NM.",
+    trap: "Heavy→Medium = 5 NM; Heavy→Light = 6 NM."
+  },
+  {
+    id: "c2_21",
+    topic: "ATC & Separation",
+    q: "A Control Zone (CTR) shall extend laterally to at least what distance from the centre of the aerodrome(s) in the direction from which approaches may be made?",
+    options: ["5 NM", "10 NM", "15 NM", "20 NM"],
+    ans: 0,
+    ref: "ICAO Annex 11",
+    exp: "A CTR starts at the surface and extends laterally at least 5 NM from the centre of the aerodrome(s) in the direction of approaches.",
+    trap: "CTR lateral minimum = 5 NM. CTA lower limit = at least 200 m (700 ft) AGL."
+  },
+  {
+    id: "c2_22",
+    topic: "ATC & Separation",
+    q: "The lower limit of a Control Area (CTA) shall be established at a height above ground or water of not less than:",
+    options: ["150 metres (500 ft)", "200 metres (700 ft)", "300 metres (1,000 ft)", "500 metres (1,650 ft)"],
+    ans: 1,
+    ref: "ICAO Annex 11",
+    exp: "A CTA does not start at the ground (that's a CTR); its lower limit must be at least 200 m (700 ft) above ground or water.",
+    trap: "200 m / 700 ft AGL is the classic Annex 11 number."
+  },
+  {
+    id: "c2_23",
+    topic: "ATC & Separation",
+    q: "When at the holding point, ATC transmits 'Cleared for immediate take-off'. What does this mean?",
+    options: [
+      "Complete all power checks first, then take off",
+      "Take off within 30 seconds",
+      "Taxi immediately onto the runway and commence a rolling take-off without stopping",
+      "Line up and wait for further clearance"
+    ],
+    ans: 2,
+    ref: "PANS-ATM Doc 4444",
+    exp: "'Cleared for immediate take-off' means enter the runway and take off immediately without stopping on the runway. If unable, refuse the clearance.",
+    trap: "Never stop on the runway on an 'immediate' clearance."
+  },
+  {
+    id: "c2_24",
+    topic: "ATC & Separation",
+    q: "In India, 'W' ATS route designators are earmarked for:",
+    options: ["International routes", "Domestic non-RNAV routes", "High-altitude supersonic routes", "Helicopter routes"],
+    ans: 1,
+    ref: "ICAO Annex 11 / Indian AIP",
+    exp: "In India, 'W' routes (like W10, W20) are domestic non-RNAV airways. ('A, B, G, R' = Regional/International non-RNAV; 'L, M, N, P' = Regional RNAV).",
+    trap: "W = Domestic non-RNAV in India."
+  },
+
+  // --- AERODROMES, MARKINGS & LIGHTING ---
+  {
+    id: "c2_25",
+    topic: "Aerodromes & Lights",
+    q: "A STOPWAY is a defined rectangular area on the ground at the end of TORA prepared as a suitable area where:",
+    options: [
+      "A landing aircraft can stop if it overruns the runway",
+      "An aircraft can be stopped in the case of an abandoned take-off",
+      "An aircraft makes its initial climb",
+      "Ground vehicles park"
+    ],
+    ans: 1,
+    ref: "ICAO Annex 14",
+    exp: "Stopway = specifically for stopping during an abandoned/rejected take-off (RTO). Clearway = for initial climb to a specified height.",
+    trap: "Stopway is NEVER counted in Landing Distance Available (LDA)—only in ASDA (TORA + Stopway)."
+  },
+  {
+    id: "c2_26",
+    topic: "Aerodromes & Lights",
+    q: "A CLEARWAY is a defined rectangular area established to:",
+    options: [
+      "Permit an aircraft to stop if it aborts take-off",
+      "Permit an aircraft to make a portion of its initial climb to a specified height",
+      "Reduce damage from runway excursions",
+      "Provide taxiway clearance"
+    ],
+    ans: 1,
+    ref: "ICAO Annex 14",
+    exp: "Clearway is an obstacle-free area (can be over land or water) under aerodrome control over which an aircraft makes part of its initial climb. TODA = TORA + Clearway.",
+    trap: "Stopway = RTO stop. Clearway = Initial climb."
+  },
+  {
+    id: "c2_27",
+    topic: "Aerodromes & Lights",
+    q: "A measured runway friction coefficient of 0.25 and below corresponds to which estimated braking action?",
+    options: ["Good (Code 5)", "Medium (Code 3)", "Medium to Poor (Code 2)", "Poor (Code 1)"],
+    ans: 3,
+    ref: "ICAO Annex 14",
+    exp: "≥0.40 = Good (5) | 0.39–0.36 = Medium/Good (4) | 0.35–0.30 = Medium (3) | 0.29–0.26 = Medium/Poor (2) | ≤0.25 = Poor (1).",
+    trap: "Remember the endpoints: ≥0.40 = Good (5), ≤0.25 = Poor (1)."
+  },
+  {
+    id: "c2_28",
+    topic: "Aerodromes & Lights",
+    q: "Runway Threshold Lights shall be:",
+    options: [
+      "Flashing white lights",
+      "Fixed unidirectional lights showing GREEN in the direction of approach to the runway",
+      "Fixed omnidirectional red lights",
+      "Fixed green or white lights"
+    ],
+    ans: 1,
+    ref: "ICAO Annex 14",
+    exp: "Runway threshold lights are fixed unidirectional GREEN lights facing the approach. Runway end lights are fixed unidirectional RED lights.",
+    trap: "Threshold = Fixed Green. Runway Threshold Identification Lights (RTIL) = Flashing White!"
+  },
+  {
+    id: "c2_29",
+    topic: "Aerodromes & Lights",
+    q: "Runway Threshold Identification Lights (RTIL), when provided, shall be:",
+    options: ["Fixed green", "Flashing green", "Fixed white", "Flashing white"],
+    ans: 3,
+    ref: "ICAO Annex 14",
+    exp: "RTILs are a pair of synchronized FLASHING WHITE lights placed symmetrically outside the runway edges at the threshold.",
+    trap: "Don't mix up Threshold Lights (fixed green) with Threshold Identification Lights (flashing white)."
+  },
+  {
+    id: "c2_30",
+    topic: "Aerodromes & Lights",
+    q: "In the PAPI system, if a pilot is ON or close to the correct approach slope, they will see:",
+    options: [
+      "Two units nearest the runway as RED and two units farthest as WHITE",
+      "Three units nearest the runway as RED and one as WHITE",
+      "All four units as WHITE",
+      "Two units nearest the runway as WHITE and two farthest as RED"
+    ],
+    ans: 0,
+    ref: "ICAO Annex 14",
+    exp: "PAPI (left side of runway): 2 Red inboard (nearest runway) + 2 White outboard = On slope. 3 Red / 1 White = Slightly low. 4 Red = Too low.",
+    trap: "Hook: 'White over White = You're out of sight (high). Red over Red = You're dead (low). 2 White 2 Red = Just right!'"
+  },
+  {
+    id: "c2_31",
+    topic: "Aerodromes & Lights",
+    q: "Which colour combination is correct for Aerodrome Information Signs?",
+    options: [
+      "Red background with white inscription",
+      "Yellow background with black inscription (direction) OR black background with yellow inscription (location)",
+      "Orange background with black inscription",
+      "Black background with red inscription"
+    ],
+    ans: 1,
+    ref: "ICAO Annex 14",
+    exp: "Mandatory Instruction signs = White on Red. Information signs: Location = Yellow on Black ('Black square, you're there'); Direction/Destination = Black on Yellow.",
+    trap: "Mandatory = White on Red. Location = Yellow on Black. Direction = Black on Yellow."
+  },
+  {
+    id: "c2_32",
+    topic: "Aerodromes & Lights",
+    q: "A black letter 'C' displayed vertically against a yellow background at an aerodrome indicates:",
+    options: [
+      "Customs clearance office",
+      "Air Traffic Services Reporting Office (ARO)",
+      "Control Tower",
+      "Cargo terminal"
+    ],
+    ans: 1,
+    ref: "ICAO Annex 2, Appendix 1",
+    exp: "A black 'C' on a yellow background marks the location of the ATS Reporting Office (where pilots file flight plans and get briefings).",
+    trap: "C = Reporting Office (ARO), NOT Customs!"
+  },
+  {
+    id: "c2_33",
+    topic: "Aerodromes & Lights",
+    q: "A transverse white stripe painted across a runway is associated with:",
+    options: ["A closed runway", "A displaced threshold", "A stopway", "A rapid exit taxiway"],
+    ans: 1,
+    ref: "ICAO Annex 14",
+    exp: "A displaced threshold is marked with a transverse white bar/stripe (with white arrows leading up to it if usable for take-off/taxi).",
+    trap: "Closed runway = White Cross (X). Displaced threshold = Transverse white stripe."
+  },
+  {
+    id: "c2_34",
+    topic: "Aerodromes & Lights",
+    q: "How many threshold stripes are required on a runway of 25 metres width?",
+    options: ["4", "6", "8", "12"],
+    ans: 1,
+    ref: "ICAO Annex 14, Table 5-1",
+    exp: "Threshold stripes by runway width: 18 m = 4 | 23 m = 6 | 30 m = 8 | 45 m = 12 | 60 m = 16. A 25 m runway falls in the 23 m bracket → 6 stripes.",
+    trap: "Quick table: 18→4, 23→6, 30→8, 45→12, 60→16."
+  },
+
+  // --- PANS-OPS & INSTRUMENT PROCEDURES ---
+  {
+    id: "c2_35",
+    topic: "PANS-OPS & Approaches",
+    q: "During a straight departure, the initial departure track is within what angle of the runway centreline alignment?",
+    options: ["10°", "15°", "25°", "30°"],
+    ans: 1,
+    ref: "PANS-OPS Doc 8168",
+    exp: "A Straight Departure has an initial track within 15° of the runway centreline. (A Straight-in Non-Precision Approach is within 30°).",
+    trap: "Straight Departure = 15°. Straight-in Approach = 30°."
+  },
+  {
+    id: "c2_36",
+    topic: "PANS-OPS & Approaches",
+    q: "For an omni-directional departure, the aircraft must climb on the extended runway centreline to what minimum height before turning?",
+    options: ["90 m (295 ft)", "120 m (394 ft)", "150 m (492 ft)", "300 m (984 ft)"],
+    ans: 1,
+    ref: "PANS-OPS Doc 8168",
+    exp: "Minimum turn height on an omni-directional / turning departure is 120 m (394 ft) above aerodrome/DER elevation (providing 90 m obstacle clearance).",
+    trap: "Turn height = 120 m (394 ft). Obstacle clearance before turn = 90 m."
+  },
+  {
+    id: "c2_37",
+    topic: "PANS-OPS & Approaches",
+    q: "What is the Minimum Obstacle Clearance (MOC) in the primary area of the Initial Approach Segment?",
+    options: ["150 m (492 ft)", "210 m (690 ft)", "300 m (984 ft)", "90 m (295 ft)"],
+    ans: 2,
+    ref: "PANS-OPS Doc 8168",
+    exp: "Primary area MOC: Initial = 300 m (984 ft) | Intermediate = reduces from 300 m to 150 m | Final (NPA with FAF) = 75 m (90 m without FAF).",
+    trap: "Initial = 300 m. Intermediate = 150 m."
+  },
+  {
+    id: "c2_38",
+    topic: "PANS-OPS & Approaches",
+    q: "What is the standard Procedure Design Gradient (PDG) for departures, and the nominal climb gradient for missed approaches?",
+    options: [
+      "PDG 2.5% | Missed Approach 3.3%",
+      "PDG 3.3% | Missed Approach 2.5%",
+      "PDG 3.0% | Missed Approach 3.0%",
+      "PDG 5.0% | Missed Approach 2.5%"
+    ],
+    ans: 1,
+    ref: "PANS-OPS Doc 8168",
+    exp: "Departure PDG = 3.3% (2.5% Obstacle Identification Surface + 0.8% margin). Nominal Missed Approach climb gradient = 2.5%.",
+    trap: "Departure = 3.3%. Missed Approach = 2.5%. Don't flip them!"
+  },
+  {
+    id: "c2_39",
+    topic: "PANS-OPS & Approaches",
+    q: "For a Category I Precision Approach, the Decision Height (DH) cannot be lower than:",
+    options: ["100 ft", "150 ft", "200 ft", "250 ft"],
+    ans: 2,
+    ref: "ICAO Annex 6 / Annex 14",
+    exp: "CAT I: DH ≥ 200 ft, RVR ≥ 550 m | CAT II: DH < 200 ft to ≥ 100 ft, RVR ≥ 300 m | CAT IIIA: DH < 100 ft, RVR ≥ 200 m.",
+    trap: "CAT I = 200 ft / 550 m. CAT II = 100 ft / 300 m."
+  },
+  {
+    id: "c2_40",
+    topic: "PANS-OPS & Approaches",
+    q: "Aircraft approach speed categories (A–E) are based on Vat, which is calculated as stalling speed in landing configuration (Vso) at max certificated landing mass multiplied by:",
+    options: ["1.15", "1.3", "1.45", "1.5"],
+    ans: 1,
+    ref: "PANS-OPS Doc 8168",
+    exp: "Vat = 1.3 × Vso. Categories: A (<91 kt), B (91–120 kt), C (121–140 kt), D (141–165 kt), E (166–210 kt).",
+    trap: "Always 1.3 × Vso."
+  }
+);
